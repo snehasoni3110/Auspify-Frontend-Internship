@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(160deg, #1d4e89, #4a90c2);
+  color: #1f2d3d;
+  min-height: 100vh;
+  padding: 30px 16px;
+}
+
+.dashboard {
+  max-width: 640px;
+  margin: auto;
+  background: #f7fbff;
+  border-radius: 16px;
+  padding: 26px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1d4e89;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  font: inherit;
+  border: 2px solid #c5d8ea;
+  border-radius: 8px;
+}
+
+button {
+  font: inherit;
+  padding: 0 22px;
+  border: none;
+  border-radius: 8px;
+  background: #1d4e89;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#message {
+  min-height: 26px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+#message.error {
+  color: #c0303b;
+}
+
+.current {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#temperature {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.box,
+.day {
+  background: #e3effa;
+  border-radius: 10px;
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.box span {
+  display: block;
+  font-size: 0.85rem;
+  color: #55718c;
+}
+
+h3 {
+  margin-bottom: 10px;
+}
+
+#forecast {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.day p {
+  font-size: 0.85rem;
+}
+
+footer {
+  margin-top: 22px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 500px) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+
+  #forecast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

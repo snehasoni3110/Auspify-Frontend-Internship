@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef1fb;
+  color: #23263a;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+.app {
+  max-width: 480px;
+  margin: auto;
+  background: #fff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(60, 70, 130, 0.15);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #4652c4;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+#taskInput {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 12px;
+  font: inherit;
+  border: 2px solid #d5d9ef;
+  border-radius: 8px;
+}
+
+#taskInput:focus {
+  outline: none;
+  border-color: #4652c4;
+}
+
+form button {
+  background: #4652c4;
+  color: #fff;
+  padding: 0 20px;
+}
+
+#error {
+  color: #c62f3b;
+  font-size: 0.9rem;
+  min-height: 24px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.filters button {
+  flex: 1;
+  padding: 8px;
+  background: #eef1fb;
+}
+
+.filters button.active {
+  background: #4652c4;
+  color: #fff;
+}
+
+#taskList {
+  list-style: none;
+}
+
+#taskList li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #eceef6;
+}
+
+#taskList input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #4652c4;
+}
+
+#taskList span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#taskList li.done span {
+  text-decoration: line-through;
+  color: #9a9db0;
+}
+
+.delete-btn {
+  background: #fdecee;
+  color: #c62f3b;
+  padding: 6px 12px;
+}
+
+#emptyText {
+  text-align: center;
+  color: #8a8da0;
+  padding: 12px 0;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+
+#clearBtn {
+  background: none;
+  color: #4652c4;
+  text-decoration: underline;
+}

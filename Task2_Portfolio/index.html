@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneha Soni | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Sneha<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="avatar">SS</div>
+      <h1>Hi, I am Sneha Soni</h1>
+      <p>BCA (IT) student and aspiring software developer</p>
+      <a href="#projects" class="btn">View my work</a>
+    </section>
+
+    <section class="section reveal" id="about">
+      <h2>About Me</h2>
+      <p>I am a final year BCA (IT) student at Gujarat University, graduating in 2027. I am learning web development by building small projects, and I am looking for a software developer internship where I can learn from real work.</p>
+      <p>Languages I speak: English, Hindi and Gujarati.</p>
+    </section>
+
+    <section class="section reveal" id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>PYTHON</li>
+        <li>C</li>
+        <li>SQL</li>
+        <li>MS Office</li>
+        <li>Google Workspace</li>
+      </ul>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Cafe Landing Page</h3>
+          <p>A responsive landing page with a mobile menu and a drawing made only with CSS.</p>
+          <small>HTML, CSS, JavaScript</small>
+          <a href="../Task1_Landing_Page/index.html">Open project</a>
+        </article>
+        <article class="project">
+          <h3>To-Do App</h3>
+          <p>Add, complete, filter and delete tasks. Tasks stay saved after a page refresh.</p>
+          <small>JavaScript, Local Storage</small>
+          <a href="../Task3_Todo_App/index.html">Open project</a>
+        </article>
+        <article class="project">
+          <h3>Weather Dashboard</h3>
+          <p>Search any city to see the current weather and a five day forecast.</p>
+          <small>Fetch API, JSON, async/await</small>
+          <a href="../Task4_Weather_Dashboard/index.html">Open project</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contact">
+      <h2>Contact Me</h2>
+      <p>You can also find me on
+        <a href="https://www.linkedin.com/in/snehasoni3110" target="_blank" rel="noopener">LinkedIn</a>.
+      </p>
+
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" autocomplete="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" autocomplete="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Sneha Soni</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
